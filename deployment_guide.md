@@ -15,7 +15,7 @@ The easiest free option for backend deployment is [Render](https://render.com).
 4. Configure the web service:
    - **Environment:** `Python`
    - **Build Command:** `pip install -r requirements.txt`
-   - **Start Command:** `uvicorn main:app --host 0.0.0.0 --port $PORT`
+   - **Start Command:** `python -m uvicorn main:app --host 0.0.0.0 --port $PORT`
 5. **Environment Variables:**
    - Add `TMDB_API_KEY` and set it to your TMDB API key value.
 6. Click **Create Web Service**. 
