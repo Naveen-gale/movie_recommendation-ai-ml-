@@ -326,7 +326,7 @@ def poster_grid(cards, cols=6, key_prefix="grid"):
 
             with colset[c]:
                 if poster:
-                    st.image(poster, use_container_width=True)
+                    st.image(poster, width="stretch")
                 else:
                     st.markdown(
                         "<div style='aspect-ratio:2/3; display:flex; align-items:center; justify-content:center; background:#222; border-radius:8px; color:#555; font-size:0.9rem;'>No Image</div>",
@@ -507,7 +507,7 @@ elif st.session_state.view == "details":
 
     with col1:
         if data.get("poster_url"):
-            st.image(data["poster_url"], use_container_width=True)
+            st.image(data["poster_url"], width="stretch")
 
     with col2:
         st.markdown(f"<h1 style='font-size: 3.5rem; margin-bottom: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);'>{data.get('title','')}</h1>", unsafe_allow_html=True)
